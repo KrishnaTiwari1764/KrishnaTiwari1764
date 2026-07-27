@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full Stack Development<br>👯 I’m looking to collaborate on Various Software products<br>🤝 I’m looking for help to get a software engineering job<br>🌱 I’m currently learning DSA<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on Full Stack Development<br>👯 I’m looking to collaborate on Various Software products<br>🤝 I’m looking For an opportunity in Software Engineering Field<br>🌱 I’m currently learning DSA<br>💬 Ask me about<br>⚡ Fun fact
 
 
 ## 🌐 Socials:
